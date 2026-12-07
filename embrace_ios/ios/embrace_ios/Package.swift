@@ -6,14 +6,14 @@ import PackageDescription
 let package = Package(
     name: "embrace_ios",
     platforms: [
-        .iOS("13.0")
+        .iOS("15.0")
     ],
     products: [
         .library(name: "embrace-ios", targets: ["embrace_ios"])
     ],
     dependencies: [
         .package(name: "FlutterFramework", path: "../FlutterFramework"),
-        .package(url: "https://github.com/embrace-io/embrace-apple-sdk", .exact("6.22.1")),
+        .package(url: "https://github.com/embrace-io/embrace-apple-sdk", .exact("7.2.0")),
         .package(url: "https://github.com/open-telemetry/opentelemetry-swift-core", from: "2.1.1")
     ],
     targets: [
